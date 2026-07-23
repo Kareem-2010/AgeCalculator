@@ -1,0 +1,77 @@
+body{
+    font-family:'inter', sans-serif;
+    background: #faf9f8;
+    color:#a855f7;
+    line-height: 1.5;
+    margin: auto;
+    width: 100%;
+}
+input{
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 16px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+}
+input:focus{
+    outline: none;
+    border-color:#a855f7;
+    background-color: #eef4ff;
+    transition: 0.5s;
+    box-shadow: 0 0 8px rgba(29, 78, 216, 0.3);
+}
+.p1{
+    color: #1e1e1e;
+}
+p:hover{
+    color: #a855f7;
+    transition: 0.5s;
+    cursor: pointer;
+}
+button{
+    border: none;
+    border-radius: 12px;
+    background-color: #a855f7;
+    margin: 10px;
+    padding: 10px 10px;
+    color: #faf9f8;
+}
+button:hover{
+    color: #7923c9;
+    transition: 0.3s;
+    cursor: pointer;
+}
+h1, .p1{
+    text-align: center;
+}
+#hero{
+    background-image:  linear-gradient(rgba(238, 182, 230, 0.103), rgba(255, 255, 255, 0)),
+        url("purple.png");
+        margin: auto;
+        padding: 200px;
+        border: none;
+        background-size: cover;
+        justify-content: center;
+        display: flex;
+        align-items: center;
+}
+#calculator{
+    background: #eef4ff;
+    width: 500px;
+    padding: 50px;
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+    /*انا استخدمت بعض الخصائص الجديدة الغير مذكورة في الكورسات المتقدمة عشان أدي للموقع جمالية*/
+}
+h1{
+    color: #1e1e1e;
+}
+.dot{
+    color:#a855f7;
+}
+#result{
+    font: bold;
+    text-align: center;
+}
